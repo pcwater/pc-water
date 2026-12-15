@@ -127,7 +127,7 @@ export default function MiningResourcesPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-black text-[#30505b] mb-6">Applicable Standards</h2>
           <div className="flex flex-wrap justify-center gap-4">
-            {['AS2304', 'AS1851', 'WHS Compliance', 'Site-Specific Requirements', 'ISO14001'].map((std) => (
+            {['AS2304', 'AS1851', 'WHS Compliance', 'Site-Specific Requirements'].map((std) => (
               <span key={std} className="bg-white border border-gray-200 text-[#30505b] px-5 py-2.5 rounded-full text-sm font-bold shadow-sm">{std}</span>
             ))}
           </div>

@@ -120,7 +120,7 @@ export default function TenderProcurementPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { title: 'Proven Track Record', desc: 'Delivered projects for government, councils, and major agencies across Australia — with documented project outcomes and client references.' },
-              { title: 'Full Compliance Documentation', desc: 'AS2304, AS4020, ISO9001, ISO14001 compliance documentation available. RPEQ-certified engineering. Zero injury safety record.' },
+              { title: 'Full Compliance Documentation', desc: 'AS2304 and AS4020 compliance documentation available. RPEQ-certified engineering. Zero injury safety record.' },
               { title: 'Responsive & Reliable', desc: 'Government procurement teams need a contractor they can rely on. We respond within one business day and deliver on our commitments.' },
             ].map((item) => (
               <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">

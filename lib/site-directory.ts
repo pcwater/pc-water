@@ -217,7 +217,7 @@ export const allServices: Entry[] = [...waterSolutionsServices, ...pcTanksServic
 export const allTools: Entry[] = [...tools, ...projectPathways]
 
 /** Standards referenced across the site, for rail chips. */
-export const STANDARDS = ['AS2304', 'AS1851', 'AS4020', 'AS/NZS 3500', 'ADWG', 'ISO 9001', 'RPEQ']
+export const STANDARDS = ['AS2304', 'AS1851', 'AS4020', 'AS/NZS 3500', 'ADWG', 'RPEQ']
 
 export type DirectoryFamily = 'services' | 'industries' | 'tools'
 
