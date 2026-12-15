@@ -175,11 +175,11 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className="flex flex-col justify-center p-8 md:p-10">
-                <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-[#3e91ce]">Founder & Managing Director</p>
+                <p className="mb-3 text-xs font-bold uppercase tracking-[0.3em] text-[#3e91ce]">Founder & Director</p>
                 <h3 className="mb-2 text-2xl font-black text-[#30505b] md:text-3xl">Michael Spiller</h3>
-                <p className="mb-6 text-sm font-semibold text-[#3e91ce] md:text-base">Civil Engineer / Water Infrastructure Specialist</p>
+                <p className="mb-6 text-sm font-semibold text-[#3e91ce] md:text-base">Senior Project Engineer / Water Infrastructure Specialist</p>
                 <p className="text-sm leading-relaxed text-gray-600 md:text-[15px]">
-                  Michael founded the business in 2013 as Parthenon Constructions Pty Ltd, which now trades as PC Tanks and PC Water Infrastructure. He has since led and delivered a broad range of significant projects. A civil engineer with deep expertise in water infrastructure, Michael brings a hands-on engineering approach to every client engagement — from initial project consultation through to final commissioning. His commitment to honest advice, technical rigour, and lasting outcomes defines the PC Water Infrastructure culture.
+                  Michael founded PC Water Infrastructure in 2013 as Parthenon Water Management as a water infrastructure contracting firm. He has since led and delivered a broad range of significant projects. As a Senior Project Engineer with deep expertise in water infrastructure, Michael brings a hands-on engineering approach to every client engagement — from initial project consultation through to final commissioning. His commitment to honest advice, technical rigour, and lasting outcomes defines the PC Water Infrastructure culture.
                 </p>
               </div>
             </div>
@@ -203,7 +203,7 @@ export default function AboutPage() {
               'Full compliance documentation package included — no chasing required',
               'Zero injury safety record across major projects — embedded, not claimed',
               'Single point of accountability from design through to commissioning',
-              'AS2304, AS4020 and AS1851 — designed and delivered to the standards that apply',
+              'AS2304, AS4020, AS1851, ISO9001, ISO14001 — all standards, all covered',
               'Honest assessments — we recommend what is right, not what is most profitable',
             ].map((diff, idx) => (
               <div key={idx} className="flex items-start gap-4 bg-white/5 border border-white/10 rounded-xl p-5">

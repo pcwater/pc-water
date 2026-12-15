@@ -396,7 +396,7 @@ export const remoteWaterConfig: CampaignConfig = {
     secondaryCta: 'Call 1300 029 804',
     image: {
       src: '/projects/doomadgee-02.jpg',
-      alt: 'The completed Doomadgee 2ML reservoir in remote Queensland, delivered by PC Water Infrastructure',
+      alt: 'PC Water Infrastructure delivering the ongoing Doomadgee 2ML reservoir in remote Queensland',
     },
     formHeading: 'Discuss Your Remote Project',
     formIntro: 'Tell us about the project. We reply within one business day.',
@@ -404,7 +404,7 @@ export const remoteWaterConfig: CampaignConfig = {
   trust: [
     { icon: 'remote', title: 'Remote project experience', body: 'Delivery where access is the challenge.' },
     { icon: 'coordinated', title: 'Coordinated delivery', body: 'One accountable team, end to end.' },
-    { icon: 'reservoir', title: '2ML Doomadgee project', body: 'Completed remote reservoir delivery.' },
+    { icon: 'reservoir', title: '2ML Doomadgee project', body: 'Ongoing remote reservoir delivery.' },
     { icon: 'australia', title: 'Australia-wide capability', body: 'Regional and remote across the country.' },
   ],
   sections: [
@@ -475,21 +475,23 @@ export const remoteWaterConfig: CampaignConfig = {
   ],
   proof: {
     eyebrow: 'PROJECT PROOF',
-    heading: 'Doomadgee 2ML Reservoir — Delivered in Remote Queensland',
+    heading: 'Doomadgee 2ML Reservoir — Remote Delivery in Progress',
     intro:
-      'Doomadgee is a remote community in Queensland’s Gulf Country, roughly 200km south of the Gulf of Carpentaria. PC Water Infrastructure delivered a 2ML ground-level tank as part of the community’s water treatment plant infrastructure — one of the most logistically complex deliveries in our portfolio.',
+      'Doomadgee is a remote community in Queensland’s Gulf Country, roughly 200km south of the Gulf of Carpentaria. PC Water Infrastructure is delivering a 2ML ground-level tank as part of the community’s water treatment plant infrastructure — one of the most logistically complex deliveries in our portfolio.',
     projects: [
       {
         name: 'Doomadgee 2ML Reservoir',
         location: 'Doomadgee, QLD (Remote) · National Water Grid Fund & QLD Government',
         scope: '2ML ground-level tank — water treatment plant storage',
-        body: 'All materials, plant and crew are transported hundreds of kilometres on unsealed roads that close in the wet season. Construction was scheduled within the dry-season window with materials pre-positioned ahead of wet-season risk, and civil earthworks were engineered to the site’s soil conditions. The 2ML tank and external access system are complete and the reservoir is in service.',
-        image: { src: '/projects/doomadgee-completed-tank-hero.jpg', alt: 'Completed 2ML ground-level tank at the Doomadgee reservoir' },
+        status: 'Ongoing project',
+        body: 'All materials, plant and crew are transported hundreds of kilometres on unsealed roads that close in the wet season. Construction is scheduled within the dry-season window with materials pre-positioned ahead of wet-season risk, and civil earthworks engineered to the site’s soil conditions. The 2ML tank structure and external access system are now built on site; the broader project remains ongoing as work progresses toward final completion and commissioning.',
+        image: { src: '/projects/doomadgee-completed-tank-hero.jpg', alt: 'Built 2ML ground-level tank at the ongoing Doomadgee reservoir project' },
       },
       {
         name: 'Civil earthworks & foundation',
         location: 'Doomadgee, QLD (Remote)',
         scope: 'Engineered earthworks in challenging soil conditions',
+        status: 'Ongoing project',
         body: 'Earthworks for a 2ML ground-level tank were engineered around the local soil conditions — the foundation stage that determines the integrity of the finished asset.',
         image: { src: '/projects/doomadgee-04.jpg', alt: 'Engineered civil earthworks for the Doomadgee 2ML reservoir foundation' },
       },
@@ -497,11 +499,12 @@ export const remoteWaterConfig: CampaignConfig = {
         name: 'Remote logistics & mobilisation',
         location: 'Doomadgee, QLD (Remote)',
         scope: 'Dry-season delivery window · pre-positioned materials',
-        body: 'Delivery was coordinated around seasonal access — crew, plant and materials were mobilised within the dry-season window, with community and government representatives engaged throughout.',
+        status: 'Ongoing project',
+        body: 'Delivery is coordinated around seasonal access — crew, plant and materials mobilised within the dry-season window, with community and government representatives engaged throughout.',
         image: { src: '/projects/doomadgee-07.jpg', alt: 'Remote site mobilisation and materials at the Doomadgee reservoir project' },
       },
     ],
-    note: 'The Doomadgee 2ML Reservoir was delivered with the Australian Government (National Water Grid Fund) and the Queensland Government.',
+    note: 'The Doomadgee 2ML Reservoir is an ongoing project delivered with the Australian Government (National Water Grid Fund) and the Queensland Government.',
   },
   process: {
     eyebrow: 'WHAT HAPPENS NEXT',

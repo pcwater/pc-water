@@ -36,7 +36,7 @@ const PROJECT_SERVICE_FALLBACKS = {
 }
 
 const PROJECT_STATUSES = {
-  'doomadgee-wtp': 'Completed',
+  'doomadgee-wtp': 'Ongoing',
 }
 
 const PROJECT_SNAPSHOT_DETAILS = {

@@ -81,7 +81,7 @@ export default function CommitmentPage() {
               },
               {
                 title: 'Engineering Standards',
-                desc: 'Our engineering standards are not minimums — they are a floor. We design, build, and maintain to AS2304, AS4020 and AS1851. Every project carries full RPEQ-certified engineering documentation.',
+                desc: 'Our engineering standards are not minimums — they are a floor. We design, build, and maintain to AS2304, AS4020, AS1851, ISO9001, and ISO14001. Every project carries full RPEQ-certified engineering documentation.',
               },
               {
                 title: 'Country Acknowledgement',
@@ -163,12 +163,13 @@ export default function CommitmentPage() {
             <p className="text-[#3e91ce] text-xs font-bold tracking-widest uppercase mb-3">/ Standards</p>
             <h2 className="text-3xl font-black text-[#30505b]">ENGINEERING STANDARDS WE WORK TO</h2>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
             {[
               { code: 'AS1851', label: 'Fire System Maintenance', desc: 'Annual fire protection maintenance' },
+              { code: 'ISO9001', label: 'Quality Management', desc: 'Quality management systems' },
+              { code: 'ISO14001', label: 'Environmental Management', desc: 'Environmental management systems' },
               { code: 'AS2304', label: 'Water Storage Tanks', desc: 'Water storage for fire protection' },
               { code: 'AS4020', label: 'Potable Water Contact', desc: 'Products in contact with drinking water' },
-              { code: 'ADWG', label: 'Drinking Water Quality', desc: 'Australian Drinking Water Guidelines' },
             ].map((std) => (
               <div key={std.code} className="bg-[#F4F6F8] rounded-xl p-5 text-center border border-gray-100">
                 <p className="text-[#3e91ce] font-black text-lg mb-1">{std.code}</p>
@@ -205,7 +206,7 @@ export default function CommitmentPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
                   </svg>
                 ),
-                desc: 'We hold our delivery to the Australian Standards that apply to each project. Every project includes full quality documentation — compliance testing, engineering certification, and systematic handover records.',
+                desc: 'We hold our delivery to AS and ISO quality standards. Every project includes full quality documentation — compliance testing, engineering certification, and systematic handover records.',
               },
               {
                 policy: 'Environmental Policy',
@@ -214,7 +215,7 @@ export default function CommitmentPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 ),
-                desc: 'We manage our environmental footprint on every project — from material selection through to waste management and site restoration.',
+                desc: 'We manage our environmental footprint on every project — from material selection through to waste management and site restoration. ISO14001 principles guide our environmental management approach.',
               },
             ].map((card) => (
               <div key={card.policy} className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">

@@ -440,11 +440,12 @@ export default function HomePage() {
               COMPLIANCE & PROCUREMENT CONFIDENCE
             </h2>
           </AnimatedSection>
-          <StaggerContainer className="grid grid-cols-2 md:grid-cols-4 gap-4" staggerDelay={0.07}>
+          <StaggerContainer className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4" staggerDelay={0.07}>
             {[
               { code: 'AS2304', label: 'Water Storage Tanks' },
               { code: 'AS4020', label: 'Potable Water Products' },
               { code: 'AS1851', label: 'Fire System Maintenance' },
+              { code: 'ISO9001', label: 'Quality Management' },
               { code: 'ADWG', label: 'Australian Drinking Water Guidelines' },
             ].map((std) => (
               <StaggerItem key={std.code}>

@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: 'What Australian standards apply to water storage tanks?',
-    answer: 'The key standards are AS2304 (water storage tanks for fire protection systems), AS4020 (products in contact with drinking water — relevant for potable storage), and AS1851 (maintenance of fire protection systems and equipment).',
+    answer: 'The key standards are AS2304 (water storage tanks for fire protection systems), AS4020 (products in contact with drinking water — relevant for potable storage), and AS1851 (maintenance of fire protection systems and equipment). ISO9001 and ISO14001 apply to quality and environmental management systems.',
   },
   {
     question: 'How do I know if my tank needs relining or replacement?',
